@@ -62,4 +62,4 @@ The **original algorithm code and archived experiments are unchanged**. To repro
 python run_extended.py --out results_reproduction --workers 4
 ```
 
-**Repository:** https://github.com/mfazilkurt-code/EMU427-3D-Bin-Packing
+**Repository:** https://github.com/mfazilkurt-code/EMU427-Final-Project
