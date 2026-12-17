@@ -1,0 +1,15 @@
+{
+  "hashes": {
+    "run_extended.py": "ccf2e0a413cced79052f66c6762b21c6d623820c7b42fd7daa90f986884f7ac3",
+    "report_graphs.py": "9c19ac696a99da2ff1e9f561153a07c1fbf67952e13678ba0c24748a4ca845b1",
+    "analysis_extended.py": "954bc450634cc6cc4a045abd98a638c9453dc6a8808bb9c1d5a48c67e48df9da",
+    "packing3d_tuned.py": "a04d38c88684c6f83323d35edcfd229e634f036339acd9ef9c82a5182675a3aa",
+    "group_solver_tuned.py": "c40e35f4f995aba0fb98b860b24900beddef9aa7f13a8984df831b7d84ae58fc",
+    "thpack9.txt": "a4f5e3a748709217cdc749f7d27940f15b9f2a31b3e840e725642237036f82cc",
+    "tuning_config.json": "d4823f83391869a6e22ce669429887c2e0f73b75c8b44801dd7062580d154aff"
+  },
+  "quick": false,
+  "include_repaired": false,
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0"
+}

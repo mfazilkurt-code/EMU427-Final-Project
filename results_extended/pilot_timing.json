@@ -1,0 +1,7 @@
+{
+  "batch_wall_s": 605.7958417000045,
+  "mean_worker_s": 72.61057195000103,
+  "workers": 4,
+  "n": 20,
+  "note": "First pilot batch wall time. Extrapolation is approximate."
+}

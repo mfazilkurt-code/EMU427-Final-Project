@@ -1,0 +1,4 @@
+﻿split,cases,mean_case_A2_gain,case_wins,case_ties,case_losses,paired_seed_wins,paired_seed_ties,paired_seed_losses,exploratory_case_sign_test_p
+development,10,0.05,2,8,0,5,95,0,0.5
+other,34,0.058823529411764705,2,32,0,2,32,0,0.5
+all,44,0.056818181818181816,4,40,0,7,127,0,0.125

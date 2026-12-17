@@ -1,0 +1,2 @@
+﻿time_s,temp,current_bins,best_bins,accepted,attempted,uphill_proposed,uphill_accepted,decoder_calls,repack_successes
+0.00024850000045262277,0.0014426950408889636,2,2,0,0,0,0,0,0
